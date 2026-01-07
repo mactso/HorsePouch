@@ -1,5 +1,10 @@
 {
-  "item.horsepouch.horse_pouch": "Horse Pouch",
-  	"advancements.horsepouch.title": "Like Any Normal Person!",
+	"item.horsepouch.horse_pouch": "Horse Pouch",
+	"item.horsepouch.horse_pouch.restorewhereyouare": "Your steed was restored where you are.",
+	"item.horsepouch.horse_pouch.restorenearby": "Your steed was restored nearby.",
+	"item.horsepouch.horse_pouch.empty": "Empty.",
+	"item.horsepouch.horse_pouch.holding": "Holding a %s.",
+	"item.horsepouch.horse_pouch.holding_named": "Holding a %s named %s.",
+	"advancements.horsepouch.title": "Like Any Normal Person!",
 	"advancements.horsepouch.description": "A pouch to store your horse."
 }

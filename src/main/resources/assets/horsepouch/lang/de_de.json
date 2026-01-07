@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "Pferdebeutel",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "Dein Reittier wurde an deiner Position wiederhergestellt.",
+    "item.horsepouch.horse_pouch.restorenearby": "Dein Reittier wurde in der Nähe wiederhergestellt.",
+    "item.horsepouch.horse_pouch.empty": "Leer.",
+    "item.horsepouch.horse_pouch.holding": "Hält ein %s.",
+    "item.horsepouch.horse_pouch.holding_named": "Hält ein %s namens %s.",
+    "advancements.horsepouch.title": "Wie jede normale Person!",
+    "advancements.horsepouch.description": "Ein Beutel, um dein Pferd zu lagern."
+}

@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "말 주머니",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "당신의 말이 현재 위치에 복원되었습니다.",
+    "item.horsepouch.horse_pouch.restorenearby": "당신의 말이 근처에 복원되었습니다.",
+    "item.horsepouch.horse_pouch.empty": "비어 있음.",
+    "item.horsepouch.horse_pouch.holding": "%s 소지 중.",
+    "item.horsepouch.horse_pouch.holding_named": "%s 소지 중, 이름: %s.",
+    "advancements.horsepouch.title": "평범한 사람처럼!",
+    "advancements.horsepouch.description": "당신의 말을 보관하기 위한 주머니."
+}

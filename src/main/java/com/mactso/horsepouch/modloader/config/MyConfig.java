@@ -1,9 +1,9 @@
-package com.mactso.horsepouch.config;
+package com.mactso.horsepouch.modloader.config;
 
 import org.apache.commons.lang3.tuple.Pair;
 
-import com.mactso.horsepouch.Main;
-import com.mactso.horsepouch.utility.Utility;
+import com.mactso.horsepouch.common.util.MyUtility;
+import com.mactso.horsepouch.modloader.main.Main;
 
 import net.minecraftforge.common.ForgeConfigSpec;
 import net.minecraftforge.common.ForgeConfigSpec.BooleanValue;
@@ -64,7 +64,7 @@ public class MyConfig {
 	}	
 
 	public static void pushDebugValue() {
-		Utility.debugMsg(1, "Happy Trails Debug Level:"+MyConfig.debugLevel);
+		MyUtility.debugMsg(1, "Happy Trails Debug Level:"+MyConfig.debugLevel);
 		COMMON.debugLevel.set( MyConfig.debugLevel);
 	}
 

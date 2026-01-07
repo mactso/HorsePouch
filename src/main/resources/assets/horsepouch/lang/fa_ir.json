@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "کیسه اسب",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "اسب شما در محل شما بازیابی شد.",
+    "item.horsepouch.horse_pouch.restorenearby": "اسب شما در نزدیکی بازیابی شد.",
+    "item.horsepouch.horse_pouch.empty": "خالی.",
+    "item.horsepouch.horse_pouch.holding": "در حال نگه داشتن %s.",
+    "item.horsepouch.horse_pouch.holding_named": "در حال نگه داشتن %s با نام %s.",
+    "advancements.horsepouch.title": "مثل هر انسان عادی!",
+    "advancements.horsepouch.description": "یک کیسه برای نگهداری اسب شما."
+}

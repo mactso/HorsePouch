@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "Sakwa na Konia",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "Twój rumak został przywrócony w twojej lokalizacji.",
+    "item.horsepouch.horse_pouch.restorenearby": "Twój rumak został przywrócony w pobliżu.",
+    "item.horsepouch.horse_pouch.empty": "Pusty.",
+    "item.horsepouch.horse_pouch.holding": "Trzyma %s.",
+    "item.horsepouch.horse_pouch.holding_named": "Trzyma %s o imieniu %s.",
+    "advancements.horsepouch.title": "Jak każda normalna osoba!",
+    "advancements.horsepouch.description": "Sakwa do przechowywania twojego konia."
+}

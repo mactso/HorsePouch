@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "马袋",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "你的坐骑已在你所在位置恢复。",
+    "item.horsepouch.horse_pouch.restorenearby": "你的坐骑已在附近恢复。",
+    "item.horsepouch.horse_pouch.empty": "空的。",
+    "item.horsepouch.horse_pouch.holding": "持有%s。",
+    "item.horsepouch.horse_pouch.holding_named": "持有名为%s的%s。",
+    "advancements.horsepouch.title": "像普通人一样！",
+    "advancements.horsepouch.description": "用于存放你的马的袋子。"
+}

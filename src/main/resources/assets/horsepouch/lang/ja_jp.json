@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "ホースポーチ",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "あなたの馬はあなたのいる場所に戻されました。",
+    "item.horsepouch.horse_pouch.restorenearby": "あなたの馬は近くに戻されました。",
+    "item.horsepouch.horse_pouch.empty": "空です。",
+    "item.horsepouch.horse_pouch.holding": "%sを所持しています。",
+    "item.horsepouch.horse_pouch.holding_named": "%sを「%s」という名前で所持しています。",
+    "advancements.horsepouch.title": "普通の人のように！",
+    "advancements.horsepouch.description": "馬を収納するためのポーチ。"
+}

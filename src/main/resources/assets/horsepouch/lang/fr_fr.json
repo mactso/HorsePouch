@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "Sac à cheval",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "Votre monture a été restaurée à votre position.",
+    "item.horsepouch.horse_pouch.restorenearby": "Votre monture a été restaurée à proximité.",
+    "item.horsepouch.horse_pouch.empty": "Vide.",
+    "item.horsepouch.horse_pouch.holding": "Tient un %s.",
+    "item.horsepouch.horse_pouch.holding_named": "Tient un %s nommé %s.",
+    "advancements.horsepouch.title": "Comme n'importe quelle personne normale !",
+    "advancements.horsepouch.description": "Une pochette pour stocker votre cheval."
+}

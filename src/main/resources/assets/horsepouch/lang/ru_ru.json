@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "Сумка для лошади",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "Ваш скакун восстановлен там, где вы находитесь.",
+    "item.horsepouch.horse_pouch.restorenearby": "Ваш скакун восстановлен поблизости.",
+    "item.horsepouch.horse_pouch.empty": "Пусто.",
+    "item.horsepouch.horse_pouch.holding": "Держит %s.",
+    "item.horsepouch.horse_pouch.holding_named": "Держит %s по имени %s.",
+    "advancements.horsepouch.title": "Как обычный человек!",
+    "advancements.horsepouch.description": "Сумка для хранения вашей лошади."
+}

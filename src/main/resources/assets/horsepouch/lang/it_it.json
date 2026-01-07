@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "Sacca per Cavalli",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "Il tuo destriero è stato ripristinato dove ti trovi.",
+    "item.horsepouch.horse_pouch.restorenearby": "Il tuo destriero è stato ripristinato nelle vicinanze.",
+    "item.horsepouch.horse_pouch.empty": "Vuoto.",
+    "item.horsepouch.horse_pouch.holding": "Contiene un %s.",
+    "item.horsepouch.horse_pouch.holding_named": "Contiene un %s di nome %s.",
+    "advancements.horsepouch.title": "Come una persona normale!",
+    "advancements.horsepouch.description": "Una sacca per conservare il tuo cavallo."
+}

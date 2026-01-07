@@ -1,9 +1,9 @@
-package com.mactso.horsepouch.utility;
+package com.mactso.horsepouch.common.util;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-import com.mactso.horsepouch.config.MyConfig;
+import com.mactso.horsepouch.modloader.config.MyConfig;
 
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
@@ -12,7 +12,7 @@ import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.LivingEntity;
 
-public class Utility {
+public class MyUtility {
 	
 	private static final Logger LOGGER = LogManager.getLogger();
 	

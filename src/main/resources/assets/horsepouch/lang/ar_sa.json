@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "حقيبة الحصان",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "تمت إعادة حصانك حيث أنت.",
+    "item.horsepouch.horse_pouch.restorenearby": "تمت إعادة حصانك بالقرب منك.",
+    "item.horsepouch.horse_pouch.empty": "فارغ.",
+    "item.horsepouch.horse_pouch.holding": "يحمل %s.",
+    "item.horsepouch.horse_pouch.holding_named": "يحمل %s باسم %s.",
+    "advancements.horsepouch.title": "مثل أي شخص عادي!",
+    "advancements.horsepouch.description": "حقيبة لتخزين حصانك."
+}

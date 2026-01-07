@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "At Çantası",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "Atınız bulunduğunuz yere geri getirildi.",
+    "item.horsepouch.horse_pouch.restorenearby": "Atınız yakında geri getirildi.",
+    "item.horsepouch.horse_pouch.empty": "Boş.",
+    "item.horsepouch.horse_pouch.holding": "%s tutuyor.",
+    "item.horsepouch.horse_pouch.holding_named": "%s tutuyor, adı %s.",
+    "advancements.horsepouch.title": "Herhangi Normal Bir İnsan Gibi!",
+    "advancements.horsepouch.description": "Atınızı saklamak için bir çanta."
+}

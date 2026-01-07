@@ -1,24 +1,25 @@
 modLoader="javafml"
-loaderVersion="[56,)"
-license="MIT License"
+loaderVersion="[61,)"
+license="MIT"
+
 [[mods]]
 modId="horsepouch"
-version="${file.jarVersion}"
+version="61.1.1"
 displayName="Horse Pouch Mod"
 displayURL="https://www.curseforge.com/minecraft/mc-mods/horsepouch"
 logoFile="Logo.png"
 authors="MacTso, Lupicus"
 description='Horse Pouch Mod.'
 [[dependencies.horsepouch]]
-    modId="forge"
-    mandatory=true
-    versionRange="[56,)"
-    ordering="NONE"
-    side="BOTH"
+modId="forge"
+mandatory=true
+versionRange="[61,)"
+ordering="NONE"
+side="BOTH"
 
 [[dependencies.horsepouch]]
-    modId="minecraft"
-    mandatory=true
-    versionRange="[1.21.6,1.22)"
-    ordering="NONE"
-    side="BOTH"
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11,1.22)"
+ordering="NONE"
+side="BOTH"

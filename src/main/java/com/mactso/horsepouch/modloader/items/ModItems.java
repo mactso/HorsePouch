@@ -1,17 +1,19 @@
-package com.mactso.horsepouch.items;
+package com.mactso.horsepouch.modloader.items;
 
 import java.lang.reflect.Field;
 import java.util.function.BiFunction;
 import java.util.function.Function;
 
-import com.mactso.horsepouch.Main;
+import com.mactso.horsepouch.common.items.Full;
+import com.mactso.horsepouch.common.items.HorsePouchItem;
+import com.mactso.horsepouch.modloader.main.Main;
 import com.mojang.serialization.MapCodec;
 
 import net.minecraft.client.renderer.item.properties.conditional.ConditionalItemModelProperties;
 import net.minecraft.client.renderer.item.properties.conditional.ConditionalItemModelProperty;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.ExtraCodecs;
 import net.minecraft.util.ExtraCodecs.LateBoundIdMapper;
 import net.minecraft.world.item.Item;
@@ -25,14 +27,14 @@ import net.minecraftforge.fml.loading.FMLEnvironment;
 public class ModItems {
 	
 // this would be Item::new if it were a food or some generic item.
-	public static final Item HORSE_POUCH = register ("horse_pouch", HorsePouchItem::new, new Properties().rarity(Rarity.COMMON));
+	public static final Item HORSE_POUCH = register ("horse_pouch", HorsePouchItem::new, new Properties().rarity(Rarity.COMMON).stacksTo(4));
 //	public static final Item EXAMPLE_BLOCK_ITEM = register(ModBlocks.EXAMPLE_BLOCK_ITEM, BlockItem::new, new Properties());
 //  if the block has a special class (like PylonBlock) then it would be PylonBlock::new;
 
 
 	private static Item register(String name, Function<Properties, Item> func, Properties prop)
 	{
-		ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath(Main.MODID, name));
+		ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Main.MODID, name));
 		return Items.registerItem(key, func, prop);
 	}
 	
@@ -50,13 +52,13 @@ public class ModItems {
 			return;
 		}
 
-		LateBoundIdMapper<ResourceLocation, MapCodec<? extends ConditionalItemModelProperty>> theirIdMapper;
+		LateBoundIdMapper<Identifier, MapCodec<? extends ConditionalItemModelProperty>> theirIdMapper;
 		if (FMLEnvironment.dist == Dist.CLIENT) {
 			try {
 				// this causes an unchecked cast warning
-				theirIdMapper = (ExtraCodecs.LateBoundIdMapper<ResourceLocation, MapCodec<? extends ConditionalItemModelProperty>>) field_ID_MAPPER
+				theirIdMapper = (ExtraCodecs.LateBoundIdMapper<Identifier, MapCodec<? extends ConditionalItemModelProperty>>) field_ID_MAPPER
 						.get(null);
-				theirIdMapper.put(ResourceLocation.parse("horsepouch:full"), Full.MAP_CODEC);
+				theirIdMapper.put(Identifier.parse("horsepouch:full"), Full.MAP_CODEC);
 			} catch (Exception e) {
 				e.printStackTrace();
 			}

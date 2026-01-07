@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "Mfuko wa Farasi",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "Farasi wako amerudishwa pale ulipo.",
+    "item.horsepouch.horse_pouch.restorenearby": "Farasi wako amerudishwa karibu na wewe.",
+    "item.horsepouch.horse_pouch.empty": "Tupu.",
+    "item.horsepouch.horse_pouch.holding": "Kishikilia %s.",
+    "item.horsepouch.horse_pouch.holding_named": "Kishikilia %s kinachoitwa %s.",
+    "advancements.horsepouch.title": "Kama Kila Mtu wa Kawaida!",
+    "advancements.horsepouch.description": "Mfuko wa kuhifadhi farasi wako."
+}

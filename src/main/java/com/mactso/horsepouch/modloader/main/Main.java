@@ -1,10 +1,8 @@
-package com.mactso.horsepouch;
+package com.mactso.horsepouch.modloader.main;
 
-import org.jetbrains.annotations.NotNull;
-
-import com.mactso.horsepouch.config.MyConfig;
-import com.mactso.horsepouch.items.ModItems;
-import com.mactso.horsepouch.utility.Utility;
+import com.mactso.horsepouch.common.util.MyUtility;
+import com.mactso.horsepouch.modloader.config.MyConfig;
+import com.mactso.horsepouch.modloader.items.ModItems;
 
 import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceKey;
@@ -23,7 +21,7 @@ public class Main {
 	    
 		public Main(FMLJavaModLoadingContext context) {
 			context.registerConfig(ModConfig.Type.COMMON, MyConfig.COMMON_SPEC);
-			Utility.debugMsg(0, MODID + ": Registering Mod"); 	        
+			MyUtility.debugMsg(0, MODID + ": Registering Mod"); 	        
 	    }
 	    
 		@Mod.EventBusSubscriber(bus=Mod.EventBusSubscriber.Bus.MOD)
@@ -34,12 +32,11 @@ public class Main {
 		    public static void onRegister(final RegisterEvent event)
 		    {
 	    	
-		    	@NotNull
 				ResourceKey<? extends Registry<?>> key = event.getRegistryKey();
+				if (key == ForgeRegistries.Keys.ITEMS) { // singleton since 1.19.4
+				    ModItems.register();
+				}
 
-		    	if (key.equals(ForgeRegistries.Keys.ITEMS)) {
-		    		ModItems.register();
-		    	}
 		    }
 		    
 	    }

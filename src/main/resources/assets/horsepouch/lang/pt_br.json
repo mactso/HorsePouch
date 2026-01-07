@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "Bolsa de Cavalo",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "Seu cavalo foi restaurado onde você está.",
+    "item.horsepouch.horse_pouch.restorenearby": "Seu cavalo foi restaurado nas proximidades.",
+    "item.horsepouch.horse_pouch.empty": "Vazio.",
+    "item.horsepouch.horse_pouch.holding": "Segurando um %s.",
+    "item.horsepouch.horse_pouch.holding_named": "Segurando um %s chamado %s.",
+    "advancements.horsepouch.title": "Como qualquer pessoa normal!",
+    "advancements.horsepouch.description": "Uma bolsa para guardar seu cavalo."
+}

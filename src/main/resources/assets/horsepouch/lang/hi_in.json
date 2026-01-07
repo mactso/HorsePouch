@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "घोड़े का थैला",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "आपका घोड़ा यहीं बहाल किया गया।",
+    "item.horsepouch.horse_pouch.restorenearby": "आपका घोड़ा पास में बहाल किया गया।",
+    "item.horsepouch.horse_pouch.empty": "खाली।",
+    "item.horsepouch.horse_pouch.holding": "%s पकड़े हुए।",
+    "item.horsepouch.horse_pouch.holding_named": "%s पकड़े हुए जिसका नाम %s है।",
+    "advancements.horsepouch.title": "साधारण व्यक्ति की तरह!",
+    "advancements.horsepouch.description": "अपने घोड़े को संग्रहीत करने के लिए एक थैला।"
+}

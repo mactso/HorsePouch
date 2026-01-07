@@ -1,0 +1,10 @@
+{
+    "item.horsepouch.horse_pouch": "Сумка для коня",
+    "item.horsepouch.horse_pouch.restorewhereyouare": "Ваш кінь відновлений там, де ви знаходитесь.",
+    "item.horsepouch.horse_pouch.restorenearby": "Ваш кінь відновлений неподалік.",
+    "item.horsepouch.horse_pouch.empty": "Порожньо.",
+    "item.horsepouch.horse_pouch.holding": "Тримати %s.",
+    "item.horsepouch.horse_pouch.holding_named": "Тримати %s на ім'я %s.",
+    "advancements.horsepouch.title": "Як будь-яка нормальна людина!",
+    "advancements.horsepouch.description": "Сумка для зберігання вашого коня."
+}
